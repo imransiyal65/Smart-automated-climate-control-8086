@@ -1,7 +1,6 @@
 # User Instructions - Smart Climate Control System
 
 This file explains how to set up and use the program.
-
 ## 1. Requirements
 
 - Windows PC (or any system that can run Emu8086)
